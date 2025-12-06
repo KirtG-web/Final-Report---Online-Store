@@ -1,0 +1,10 @@
+.footer {
+  background-color: #1f1f1f; /* same color as navbar */
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: auto; /* pushes it to bottom */
+}
+
+
+
